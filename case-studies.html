@@ -19,6 +19,7 @@
       <nav class="site-nav">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
         <a href="case-studies.html" aria-current="page">Case Studies</a>
         <a href="playbook.html">Playbook</a>
         <a href="resume.html">Resume</a>
@@ -30,7 +31,7 @@
 
   <main>
 
-    <section class="section">
+    <section class="section" id="creative-ops">
       <div class="wrap">
         <div class="prose">
           <p class="kicker">Case Study</p>
@@ -40,7 +41,7 @@
 
         <div class="case-meta">
           <div><span>Company</span>Blue Yonder, enterprise supply chain SaaS</div>
-          <div><span>Role</span>Program Manager &amp; Creative Operations Lead</div>
+          <div><span>Role</span>Program &amp; Special Projects Manager, leading Creative Operations</div>
           <div><span>Scope</span>Creative Operations, cross-departmental</div>
         </div>
 
@@ -70,7 +71,7 @@
           <p>Beyond the metrics, the team's standing changed. With standardized intake, visible pipelines, and reliable delivery dates, Creative Operations went from a bottleneck to a function other departments modeled their own processes on.</p>
 
           <h2>Where it's going: the 7-agent playbook</h2>
-          <p>That operational foundation is the basis for my current focus: an AI agent workflow playbook that automates the coordination work humans shouldn't be doing. Seven agents, each mapped to a pain point the Blue Yonder transformation surfaced:</p>
+          <p>That operational foundation is the basis for the AI agents I now run in production (see <a href="projects.html">Projects</a>) and for a 7-agent workflow playbook I'm designing, built to automate the coordination work humans shouldn't be doing. Seven agents, each mapped to a pain point the Blue Yonder transformation surfaced:</p>
           <ul>
             <li><strong>Intake checker</strong>: validates requests for completeness before they enter the queue</li>
             <li><strong>Request router</strong>: assigns work to the right person and service tier automatically</li>
@@ -85,6 +86,47 @@
           <div class="hero-actions">
             <a class="btn" href="contact.html">Discuss a project like this</a>
             <a class="btn secondary" href="resume.html">See full experience</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <section class="section" id="work-order">
+      <div class="wrap">
+        <div class="prose">
+          <p class="kicker">Case Study</p>
+          <h1>One Work Order instead of many</h1>
+          <p class="lede">Requestors were filling out several documents for one project, and the teams doing the work still had to chase missing details. I listened to the gaps, used Claude to analyze our old request documents and workflows, and designed a single Work Order that is now used across Marketing and is becoming an internal tool.</p>
+        </div>
+
+        <div class="case-meta">
+          <div><span>Company</span>Enterprise supply chain SaaS, Marketing</div>
+          <div><span>Role</span>Program &amp; Special Projects Manager</div>
+          <div><span>Scope</span>Request intake across Marketing</div>
+        </div>
+
+        <div class="prose" style="margin-top: 56px;">
+          <h2>The problem</h2>
+          <p>Field Marketing requestors were expected to fill out more than one request document for the same project. Each document asked for slightly different things, so the details Creative and Digital needed were often missing, and executional teams spent their time sending follow-up questions instead of starting the work.</p>
+
+          <h2>The approach</h2>
+          <p><strong>1. Listen to the gaps.</strong> I started with the people on both sides of the request: what requestors found confusing, and what Creative and Digital kept having to ask for.</p>
+          <p><strong>2. Let Claude find the overlap.</strong> I gave Claude our old work orders and our current workflows and had it compare them: where the documents repeated each other, where they disagreed, and which questions never got answered up front.</p>
+          <p><strong>3. Design one document around what each team needs.</strong> Together we built a single Work Order shaped by the inputs each team actually uses, not by how the old forms happened to be organized. I revised it with cross-functional feedback across several versions.</p>
+          <p><strong>4. Roll it out with training.</strong> I rolled it out across Marketing with a recorded training session and Q&amp;A, so the people filling it out could learn it on their own schedule.</p>
+
+          <p class="pull">The process was redesigned before any tool was built. The tool comes next, and it only works because the document underneath it is already right.</p>
+
+          <h2>The result</h2>
+          <p>One Work Order now replaces several request documents across Marketing. The aim is fewer follow-up questions from the teams doing the work, because the request arrives with what they need. I'm tracking adoption and follow-up questions so I can report the change with numbers.</p>
+
+          <h2>Where it's going: an internal tool</h2>
+          <p>The Work Order is becoming an internal tool where a requestor enters what they need and the tool makes sure the request has everything Creative and Digital require before it is sent. I have mapped how to build it, confirmed which features are feasible, and started gathering requirements. It follows the same pattern as most of what I build: map the process, standardize it, then automate it.</p>
+
+          <div class="hero-actions">
+            <a class="btn" href="projects.html">See what else I've built</a>
+            <a class="btn secondary" href="contact.html">Discuss a project like this</a>
           </div>
         </div>
       </div>

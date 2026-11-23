@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Jessica Bargenquast</title>
+  <meta name="description" content="AI agents, Claude and MCP integrations, dashboards, and internal tools I've built for marketing teams, plus free guides to build your own.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="index.html">Jessica Bargenquast</a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="playbook.html">Playbook</a>
+        <a href="resume.html">Resume</a>
+        <a href="insights.html">Insights</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="prose">
+          <p class="kicker">Projects</p>
+          <h1>What I build</h1>
+          <p class="lede">AI agents, Claude and MCP integrations, dashboards, and internal tools for marketing teams. Most were built with no budget, by sitting with the people who use them and removing the step that slows them down.</p>
+          <p style="color: var(--iron-muted); font-size: var(--text-sm);">The visuals on this page are illustrative recreations in my own style, using sample data only.</p>
+        </div>
+
+        <div class="project-grid">
+
+          <div class="card">
+            <div class="figure" aria-hidden="true">
+              <span class="fig-label">Agents running in Wrike</span>
+              <div class="fig-row"><span><strong>Priority cascade</strong><br>New item inherits its project's priority</span><span class="fig-pill">Agent</span></div>
+              <div class="fig-row"><span><strong>Cancelled-task cleanup</strong><br>Status changes, assignee is cleared</span><span class="fig-pill">Agent</span></div>
+              <div class="fig-row"><span><strong>Project auto-naming</strong><br>New project renamed from its parent program</span><span class="fig-pill">Agent</span></div>
+              <div class="fig-row"><span><strong>Exact-logic steps</strong><br>240+ plain automation rules</span><span class="fig-pill done">Rules</span></div>
+            </div>
+            <div class="card-top"><h3>Wrike AI agents</h3><span class="badge">Live</span></div>
+            <p>Agents and more than 240 automation rules keep priorities, assignments, and project names accurate across Marketing. In 12 days they made <span class="metric">1,535 updates</span>, 1,228 by agents and 307 by rules, saving about 26 hours of manual work.</p>
+            <p>When the logic is exact I use a plain rule instead of an agent, which keeps AI usage down. One failure took three controlled tests to prove it was a Wrike product bug, and then I built the workaround.</p>
+          </div>
+
+          <div class="card">
+            <div class="figure" aria-hidden="true">
+              <span class="fig-label">Large project build</span>
+              <div class="fig-flow">
+                <div><div class="fig-big">5 to 6 hrs</div>by hand</div>
+                <span>&rarr;</span>
+                <div><div class="fig-big">30 to 45 min</div>with Claude + MCP</div>
+              </div>
+              <div class="fig-sample">Update reviews: 30 min down to 5 min</div>
+            </div>
+            <div class="card-top"><h3>Claude connected to Wrike</h3><span class="badge">Live</span></div>
+            <p>I linked Claude to Wrike through MCP. It stands up and restructures large projects from a spreadsheet, pulls reporting, and does gap analysis that looks at how work actually stalls instead of taking the numbers at face value. Estimated savings: <span class="metric">107 to 226 hours a year</span>.</p>
+          </div>
+
+          <div class="card">
+            <div class="figure" aria-hidden="true">
+              <span class="fig-label">Marketing Pulse</span>
+              <div class="fig-circles">
+                <div class="fig-circle">88<small>active</small></div>
+                <div class="fig-circle">105<small>started</small></div>
+                <div class="fig-circle">48<small>done</small></div>
+                <div class="fig-circle">120<small>change requests</small></div>
+              </div>
+              <div class="fig-bars">
+                <div class="fig-bar"><span>Product Mktg</span><i style="width:90%"></i></div>
+                <div class="fig-bar"><span>Mktg Ops</span><i class="clay" style="width:75%"></i></div>
+                <div class="fig-bar"><span>Brand</span><i style="width:62%"></i></div>
+                <div class="fig-bar"><span>Demand Gen</span><i class="brass" style="width:50%"></i></div>
+              </div>
+              <div class="fig-sample">Sample data</div>
+            </div>
+            <div class="card-top"><h3>Marketing Pulse</h3><span class="badge">Live</span></div>
+            <p>A live Wrike dashboard for marketing leaders. Headline numbers, signals to look into, workload by owner, change requests, trend lines, and year-over-year comparison, with every chart clickable down to the projects behind it. I also coached a coworker to build their own version.</p>
+          </div>
+
+          <div class="card">
+            <div class="figure" aria-hidden="true">
+              <span class="fig-label">Project baseline tracker</span>
+              <div class="fig-row"><span><strong>Launch: 11 days out, on plan</strong></span><span class="fig-pill">On track</span></div>
+              <div class="fig-row"><span>Homepage and nav build</span><span class="fig-pill done">Done</span></div>
+              <div class="fig-row"><span>Leadership bios and approvals</span><span class="fig-pill done">Done</span></div>
+              <div class="fig-row"><span>Leadership review rounds</span><span class="fig-pill warn">Due in 2 days</span></div>
+              <div class="fig-sample">Sample data</div>
+            </div>
+            <div class="card-top"><h3>Project baseline tracker</h3><span class="badge">Live</span></div>
+            <p>Large website projects report their own status to me every week. The tracker compares baseline dates to current dates in Wrike and writes a plain-language summary, so there is no chasing owners and no manual roll-up before a check-in.</p>
+          </div>
+
+          <div class="card">
+            <div class="figure" aria-hidden="true">
+              <span class="fig-label">Dashboard viewer</span>
+              <div class="fig-row"><span><strong>Publish a dashboard</strong><br>From Claude, in one step</span><span class="fig-pill">Step 1</span></div>
+              <div class="fig-row"><span><strong>Share a link</strong><br>Viewer needs no Claude account</span><span class="fig-pill">Step 2</span></div>
+              <div class="fig-row"><span><strong>Browse the gallery</strong><br>Find other dashboards</span><span class="fig-pill">Step 3</span></div>
+            </div>
+            <div class="card-top"><h3>Claude dashboard viewer</h3><span class="badge">Tested</span></div>
+            <p>Dashboards built in Claude could only be opened by people with Claude access. This viewer lets non-Claude users open them, publish new ones, and find the others. It is tested and working.</p>
+          </div>
+
+          <div class="card">
+            <div class="figure" aria-hidden="true">
+              <span class="fig-label">Template Desk</span>
+              <div class="fig-flow">
+                <div>Edit the email in the browser</div>
+                <span>&rarr;</span>
+                <div>Download a send-ready Outlook draft</div>
+              </div>
+              <div class="fig-sample">No HTML. Works on Mac.</div>
+            </div>
+            <div class="card-top"><h3>Template Desk</h3><span class="badge">Ready</span></div>
+            <p>Marketers edit email templates in a browser and download an Outlook-ready draft. No HTML, no marketing-automation login, and it works on Mac. Built and tested, and waiting on a template refresh before launch.</p>
+          </div>
+
+          <div class="card">
+            <div class="figure" aria-hidden="true">
+              <span class="fig-label">Which Claude model for which job</span>
+              <div class="fig-row"><span><strong>Haiku</strong><br>Volume work you already know how to judge</span></div>
+              <div class="fig-row"><span><strong>Sonnet</strong><br>The normal week: drafts, roll-ups, brief QA</span></div>
+              <div class="fig-row"><span><strong>Opus</strong><br>When a wrong answer costs something</span></div>
+            </div>
+            <div class="card-top"><h3>Claude model guide and shared skills</h3><span class="badge">Live</span></div>
+            <p>A plain-language guide that tells all 15 marketing functions which Claude model fits which task, plus shared Claude skills so a build in one team becomes a build everyone can use. I wrote about it in <a href="insights.html">Insights</a>.</p>
+          </div>
+
+          <div class="card">
+            <div class="figure" aria-hidden="true">
+              <span class="fig-label">One request form</span>
+              <div class="fig-flow">
+                <div>Several request documents</div>
+                <span>&rarr;</span>
+                <div>One Work Order</div>
+              </div>
+              <div class="fig-sample">Now used across Marketing</div>
+            </div>
+            <div class="card-top"><h3>The Work Order</h3><span class="badge">Rolled out</span></div>
+            <p>I gave Claude our old request documents and workflows, and we designed one Work Order around what each team actually needs. It replaced several documents and is now being developed into an internal tool.</p>
+            <p class="card-link"><a href="case-studies.html#work-order">Read the case study &rarr;</a></p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="jornada">
+      <div class="wrap">
+        <div class="prose">
+          <p class="kicker">Built in my own time</p>
+          <h2>Jornada: a travel planning app, built in Claude Code</h2>
+          <p class="lede">A trip planner for groups: day-by-day schedule, ideas, stays, expense splitting, and AI suggestions. It has its own MCP server, so Claude can read a trip and suggest places and notes, but can never change the trip on its own. Nothing is added until a person keeps it.</p>
+          <p>Personal projects are my testing ground for how AI really behaves. Every wrong turn teaches me something I bring back to the way I build and teach at work.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://jornadatravel.app">Visit jornadatravel.app</a>
+          </div>
+        </div>
+        <div class="shot-row">
+          <img src="assets/jornada/gallery-overview.webp" alt="Jornada trip overview showing a Portugal itinerary with AI suggestions" loading="lazy">
+          <img src="assets/jornada/itinerary.webp" alt="Jornada day plan with morning, afternoon, and evening items" loading="lazy">
+          <img src="assets/jornada/money.webp" alt="Jornada expense splitting screen showing who owes what" loading="lazy">
+          <img src="assets/jornada/suggestions.webp" alt="Jornada AI suggestions list where each suggestion must be kept or discarded" loading="lazy">
+        </div>
+        <p style="color: var(--iron-muted); font-size: var(--text-sm);">Screens use sample trip data.</p>
+      </div>
+    </section>
+
+    <section class="section" id="guides">
+      <div class="wrap">
+        <div class="prose">
+          <p class="kicker">Free guides</p>
+          <h2>Build these yourself</h2>
+          <p class="lede">The guides I wrote for my webinars, for non-technical marketers. Each has copy-and-paste prompts and uses sample data only.</p>
+        </div>
+        <ul class="download-list">
+          <li>
+            <strong>Building practical AI agents in Wrike</strong>
+            <p>Three working agents with setup steps and copy-ready prompts: priority sync, cancelled-work cleanup, and auto-naming. <a href="assets/guides/Wrike-AI-Agents-Webinar-Guide.pdf" download>Download PDF</a></p>
+          </li>
+          <li>
+            <strong>Build a live Wrike dashboard with Claude</strong>
+            <p>A starter prompt and follow-ups for a dashboard that reads your Wrike data each time it opens, plus how to check the numbers. <a href="assets/guides/Build-a-Live-Wrike-Dashboard-with-Claude.pdf" download>Download PDF</a></p>
+          </li>
+          <li>
+            <strong>Build a project baseline tracker with Claude</strong>
+            <p>Turn Wrike's baseline dates into a weekly, plain-language status page. <a href="assets/guides/Build-a-Project-Baseline-Tracker-with-Claude.pdf" download>Download PDF</a></p>
+          </li>
+          <li>
+            <strong>Build a Wrike project from Excel with Claude</strong>
+            <p>Hand Claude a spreadsheet and have it build a full project, with tasks, links, and schedule. <a href="assets/guides/Build-a-Wrike-Project-from-Excel-with-Claude.pdf" download>Download PDF</a></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="prose">
+          <h2>Want something like this for your team?</h2>
+          <p>I start by listening to where the week gets stuck.</p>
+          <div class="hero-actions">
+            <a class="btn" href="contact.html">Get in touch</a>
+            <a class="btn secondary" href="case-studies.html">Read the case studies</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>© 2026 Jessica Bargenquast</div>
+      <div>
+        <a href="contact.html">Contact</a> ·
+        <a href="https://linkedin.com/in/jessbarg">LinkedIn</a>
+      </div>
+    </div>
+    <div class="wrap footer-legal">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-use.html">Terms of Use</a>
+      <a href="cookie-notice.html">Cookie Notice</a>
+      <button type="button" class="footer-legal-btn open-cookie-preferences">Cookie Preferences</button>
+    </div>
+  </footer>
+
+  <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie preferences" hidden>
+    <div class="cookie-banner-inner">
+      <p>This site doesn't use analytics or advertising cookies today. This choice is saved so it's ready to apply automatically if that ever changes. See the <a href="cookie-notice.html">Cookie Notice</a>.</p>
+      <div class="cookie-banner-actions">
+        <button type="button" class="btn secondary" id="cookie-reject">Reject non-essential</button>
+        <button type="button" class="btn" id="cookie-accept">Accept</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/cookie-consent.js"></script>
+
+</body>
+</html>

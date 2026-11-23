@@ -797,3 +797,68 @@ img { max-width: 100%; display: block; }
   vertical-align: top;
 }
 .playbook-table tr:last-child td { border-bottom: none; }
+
+/* ============================================================
+   Projects page, talks, and illustrative figures
+   Figures are small HTML recreations in the site brand, using
+   sample data only.
+   ============================================================ */
+
+.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--space-lg); margin-top: var(--space-xl); }
+.project-grid .card { display: flex; flex-direction: column; }
+.card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 0.4em; }
+.card-top h3 { margin: 0; }
+.card .metric { font-family: var(--font-heading); font-weight: 700; color: var(--accent-dark); }
+.card .card-link { margin-top: auto; padding-top: 1.1em; font-size: var(--text-sm); font-weight: 500; margin-bottom: 0; }
+
+.figure {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  margin-bottom: var(--space-md);
+  font-size: var(--text-xs);
+  line-height: 1.4;
+  color: var(--iron-soft);
+}
+.figure .fig-label { display: block; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--iron-muted); font-weight: 600; margin-bottom: 8px; }
+.fig-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 7px 0; border-top: 1px solid var(--border-dark); }
+.fig-row:first-of-type { border-top: none; }
+.fig-row strong { color: var(--iron); font-weight: 600; }
+.fig-pill { flex: none; padding: 2px 8px; border-radius: 99px; font-size: 10px; font-weight: 600; background: var(--accent-tint); color: var(--accent-dark); border: 1px solid var(--accent); }
+.fig-pill.warn { background: var(--brass-light); color: #8a5f17; border-color: var(--brass); }
+.fig-pill.done { background: var(--white); color: var(--iron-soft); border-color: var(--border-dark); }
+.fig-circles { display: flex; gap: 8px; margin-bottom: 10px; }
+.fig-circle { flex: 1; aspect-ratio: 1; max-width: 64px; border-radius: 50%; background: var(--iron); color: var(--white); display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: var(--font-heading); font-weight: 700; font-size: 15px; line-height: 1; }
+.fig-circle small { font-family: var(--font-body); font-weight: 400; font-size: 8px; margin-top: 3px; opacity: 0.8; text-align: center; }
+.fig-bars { display: grid; gap: 6px; }
+.fig-bar { display: grid; grid-template-columns: 78px 1fr; gap: 8px; align-items: center; }
+.fig-bar i { display: block; height: 8px; border-radius: 4px; background: var(--accent); }
+.fig-bar i.clay { background: var(--accent-2); }
+.fig-bar i.brass { background: var(--brass); }
+.fig-flow { display: flex; align-items: center; gap: 8px; justify-content: space-between; text-align: center; }
+.fig-flow > div { flex: 1; background: var(--white); border: 1px solid var(--border-dark); border-radius: var(--radius-sm); padding: 8px 6px; }
+.fig-flow > span { color: var(--accent); font-weight: 700; }
+.fig-big { font-family: var(--font-heading); font-weight: 700; font-size: 22px; color: var(--iron); line-height: 1.1; }
+.fig-sample { margin-top: 8px; font-size: 10px; color: var(--iron-muted); }
+
+.shot-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-md); margin: var(--space-xl) 0 var(--space-lg); }
+.shot-row img { width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--border-dark); }
+@media (max-width: 760px) { .shot-row { grid-template-columns: repeat(2, 1fr); } }
+
+.talk-date { font-family: var(--font-heading); font-weight: 600; color: var(--accent-dark); font-size: var(--text-sm); margin-bottom: 0.4em; }
+.download-list { list-style: none; margin: var(--space-lg) 0 0; padding: 0; max-width: 760px; }
+.download-list li { padding: var(--space-md) 0; border-top: 1px solid var(--border); }
+.download-list li:last-child { border-bottom: 1px solid var(--border); }
+.download-list strong { font-family: var(--font-heading); font-size: var(--text-md); }
+.download-list p { margin: 0.2em 0 0; color: var(--iron-soft); }
+
+/* Print: used to make the downloadable resume PDF from resume.html */
+@media print {
+  .site-header, .site-footer, .cookie-banner, .resume-header .btn { display: none !important; }
+  body { background: #fff; font-size: 11pt; }
+  .section { padding: 14pt 0; }
+  .job, .card, .stat { break-inside: avoid; }
+}
+
+@page { margin: 0.6in; }
